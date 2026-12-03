@@ -1,0 +1,6 @@
+.env
+__pychache__/
+*.pyc
+.venv/
+.vscode/
+*.csv
